@@ -1,4 +1,4 @@
-You can define custom colors the next way.
+You can define custom colors to be used as default the next way.
 
 ```lua
 "Zeioth/heirline-components.nvim",
