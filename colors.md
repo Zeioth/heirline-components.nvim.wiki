@@ -32,5 +32,5 @@ opts = {
 ## How to change the color of a single component
 You can achieve this by manually passing a `hl` parameter to your component as in
 ```lua
-lib.component.fill { hl = { fg = "#ebae34", bg = "#abb2bf" } }
+require("heirline-components.all").component.fill { hl = { fg = "#ebae34", bg = "#abb2bf" } }
 ```
