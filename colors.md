@@ -28,3 +28,9 @@ opts = {
 * The normal priority order for colors is `your colors > colorscheme > fallback colors`
 * But when you use this option, priority will be `your colors > fallback colors`
 * So make sure you define all colors, or the ugly fallback ones will be used.
+
+## How to change the color of a single component
+You can achieve this by manually passing a `hl` parameter to your component as in
+```lua
+lib.component.fill { hl = { fg = "#ebae34", bg = "#abb2bf" } }
+```
