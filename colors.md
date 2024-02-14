@@ -1,4 +1,4 @@
-You can define custom colors to be used as default the next way.
+Normally, your colorscheme colors and used by default and they should look great. But you can define your own custom colors to be used by default by all components the next way.
 
 ```lua
 "Zeioth/heirline-components.nvim",
