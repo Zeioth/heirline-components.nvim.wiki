@@ -29,7 +29,7 @@ opts = {
 * But when you use this option, priority will be `your colors > fallback colors`
 * So make sure you define all colors, or the ugly fallback ones will be used.
 
-## How to have more control
+## If you need more control
 All components allow `hl`, so you can also specify your colors by component.
 ```lua
 require("heirline-components.all").component.fill { hl = { fg = "#ebae34", bg = "#abb2bf" } }
