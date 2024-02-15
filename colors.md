@@ -30,7 +30,7 @@ opts = {
 * So make sure you define all colors, or the ugly fallback ones will be used.
 
 ## How to have more control
-You can achieve this by manually passing a `hl` parameter to your component as in
+You all components allow a `hl` option.
 ```lua
 require("heirline-components.all").component.fill { hl = { fg = "#ebae34", bg = "#abb2bf" } }
 ```
