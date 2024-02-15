@@ -29,7 +29,7 @@ opts = {
 * But when you use this option, priority will be `your colors > fallback colors`
 * So make sure you define all colors, or the ugly fallback ones will be used.
 
-## How to change the color of a single component
+## How to have more control
 You can achieve this by manually passing a `hl` parameter to your component as in
 ```lua
 require("heirline-components.all").component.fill { hl = { fg = "#ebae34", bg = "#abb2bf" } }
