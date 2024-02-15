@@ -25,7 +25,7 @@ opts = {
 },
 ```
 
-* The normal priority order for colors is `your colors > colorscheme > fallback colors`
+* The normal priority order for colors is `your colorscheme colors > fallback colors`
 * But when you use this option, priority will be `your colors > fallback colors`
 * So make sure you define all colors, or the ugly fallback ones will be used.
 
