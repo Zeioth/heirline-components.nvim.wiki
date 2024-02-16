@@ -11,4 +11,4 @@ If you prefer the look of classic vim, you can add it like:
 require("heirline-components.core").component.mode { mode_text = { "center" } } -- on the left side
 require("heirline-components.core").component.mode { mode_text = {"center"}, surround = { separator = "right" } } -- on the right side
 ```
-![screenshot_2024-02-16_22-03-00_301764056](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/e9e94075-3fa3-4e5c-b7d2-3d4a970dd511)
+![screenshot_2024-02-16_22-41-04_852435969](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/b6710bbf-072e-4c64-88c0-dfe94facd407)
