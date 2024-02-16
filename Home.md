@@ -12,7 +12,7 @@ We link these wiki pages to the readme, to keep it lightweight.
 * git_diff
 * diagnostics
 * treesitter
-* lsp
+* [lsp](https://github.com/Zeioth/heirline-components.nvim/wiki/lsp)
 * virtualenv
 * compiler_state
 
