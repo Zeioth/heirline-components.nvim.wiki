@@ -4,7 +4,7 @@ You can add this component to the statusline section of heirline opts.
 require("heirline-components.lua").component.cmd_info(),
 ```
 You can see how this component look on the extremes of the next image. It will show blue for normal mode, green for insert mode... etc.
-![screenshot_2024-02-16_21-56-49_162200199](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/5a4c2bac-eefb-443a-9f12-8ce5cf3c3ed7)
+![screenshot_2024-02-16_22-42-12_077498229](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/6fd81173-1bd9-4ccf-ab29-7a422aa868f7)
 
 If you prefer the look of classic vim, you can add it like:
 ```lua
@@ -12,3 +12,7 @@ require("heirline-components.core").component.mode { mode_text = { "center" } } 
 require("heirline-components.core").component.mode { mode_text = {"center"}, surround = { separator = "right" } } -- on the right side
 ```
 ![screenshot_2024-02-16_22-41-04_852435969](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/b6710bbf-072e-4c64-88c0-dfe94facd407)
+
+
+## More info
+We ship this default because it fit better on smartphone devices.
