@@ -1,5 +1,21 @@
 We link these wiki pages to the readme, to keep it lightweight.
 
+## statusline components
+
+* fill
+* file_info
+* file_encoding
+* nav
+* cmd_info
+* mode
+* git_branch
+* git_diff
+* diagnostics
+* treesitter
+* lsp
+* virtualenv
+* compiler_state
+
 ## Available options
 
 * [icons](https://github.com/Zeioth/heirline-components.nvim/wiki/icons)
