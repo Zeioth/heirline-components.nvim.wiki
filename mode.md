@@ -8,7 +8,7 @@ You can see how this component look on the extremes of the next image. It will s
 
 If you prefer the look of classic vim, you can add it like:
 ```lua
-require("heirline-components.core").component.mode({ mode_text = { "center" } })
+require("heirline-components.core").component.mode { mode_text = { "center" } }
 require("heirline-components.core").component.mode { mode_text = {"center"}, surround = { separator = "right" } },
 ```
 ![screenshot_2024-02-16_22-03-00_301764056](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/e9e94075-3fa3-4e5c-b7d2-3d4a970dd511)
