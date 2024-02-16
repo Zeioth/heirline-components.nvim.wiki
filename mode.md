@@ -25,6 +25,7 @@ For example to use the component `mode` with the provider `mode_text` and its op
 ```lua
 component.mode(mode_text = { pad_text = "right" })
 ```
+To align the text displayed by the component mode.
 
 ## More info
 We don't enable `mode_text` by default default because it fit better on smartphone devices.
