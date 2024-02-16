@@ -7,7 +7,7 @@ We link these wiki pages to the readme, to keep it lightweight.
 * file_encoding
 * nav
 * cmd_info
-* mode
+* [mode](https://github.com/Zeioth/heirline-components.nvim/wiki/mode)
 * git_branch
 * git_diff
 * diagnostics
