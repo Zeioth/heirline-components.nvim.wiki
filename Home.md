@@ -2,20 +2,19 @@ We link these wiki pages to the readme, to keep it lightweight.
 
 ## Statusline components
 
-* fill
-* file_info
-* file_encoding
-* nav
-* cmd_info
-* mode
-* separated_path
-* git_branch
-* git_diff
-* diagnostics
-* treesitter
-* lsp
-* virtualenv
-* compiler_state
+* [fill](https://github.com/Zeioth/heirline-components.nvim/wiki/fill)
+* [file_info](https://github.com/Zeioth/heirline-components.nvim/wiki/file_info)
+* [file_encoding](https://github.com/Zeioth/heirline-components.nvim/wiki/file_encoding)
+* [nav](https://github.com/Zeioth/heirline-components.nvim/wiki/nav)
+* [cmd_info](https://github.com/Zeioth/heirline-components.nvim/wiki/cmd_info)
+* [mode](https://github.com/Zeioth/heirline-components.nvim/wiki/mode)
+* [git_branch](https://github.com/Zeioth/heirline-components.nvim/wiki/git_branch)
+* [git_diff](https://github.com/Zeioth/heirline-components.nvim/wiki/icons git_diff)
+* [diagnostics](https://github.com/Zeioth/heirline-components.nvim/wiki/diagnostics)
+* [treesitter](https://github.com/Zeioth/heirline-components.nvim/wiki/treesitter)
+* [lsp](https://github.com/Zeioth/heirline-components.nvim/wiki/lsp)
+* [virtualenv](https://github.com/Zeioth/heirline-components.nvim/wiki/virtualenv)
+* [compiler_state](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_state)
 
 ## Winbar components
 * breadcrumbs_when_inactive
