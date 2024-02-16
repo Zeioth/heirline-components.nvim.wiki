@@ -9,7 +9,7 @@ We link these wiki pages to the readme, to keep it lightweight.
 * [cmd_info](https://github.com/Zeioth/heirline-components.nvim/wiki/cmd_info)
 * [mode](https://github.com/Zeioth/heirline-components.nvim/wiki/mode)
 * [git_branch](https://github.com/Zeioth/heirline-components.nvim/wiki/git_branch)
-* [git_diff](https://github.com/Zeioth/heirline-components.nvim/wiki/icons git_diff)
+* [git_diff](https://github.com/Zeioth/heirline-components.nvim/wiki/git_diff)
 * [diagnostics](https://github.com/Zeioth/heirline-components.nvim/wiki/diagnostics)
 * [treesitter](https://github.com/Zeioth/heirline-components.nvim/wiki/treesitter)
 * [lsp](https://github.com/Zeioth/heirline-components.nvim/wiki/lsp)
