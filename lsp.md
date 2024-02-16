@@ -1,0 +1,1 @@
+Adding this component is not enough to make it work because it has some LSP integration. To enable it add the next (WIP):
