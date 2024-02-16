@@ -23,7 +23,7 @@ spell = { str = "", icon = { kind = "Spellcheck" }, show_empty = true } -- if se
 ```
 For example to use the component `mode` with the provider `mode_text` and its option `pad_text` you could do: 
 ```lua
-component.mode(mode_text = { pad_text = "right" })`
+component.mode(mode_text = { pad_text = "right" })
 ```
 
 ## More info
