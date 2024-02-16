@@ -13,6 +13,13 @@ require("heirline-components.core").component.mode { mode_text = {"center"}, sur
 ```
 ![screenshot_2024-02-16_22-41-04_852435969](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/b6710bbf-072e-4c64-88c0-dfe94facd407)
 
+## Available providers
+
+```lua
+mode_text =  { pad_text = "center" } -- if set, displays text.
+paste =  { str = "", icon = { kind = "Paste" }, show_empty = true } -- if set, displays if paste is enabled.
+spell = { str = "", icon = { kind = "Spellcheck" }, show_empty = true } -- if set, displays if spellcheck is on.
+```
 
 ## More info
 We ship this default because it fit better on smartphone devices.
