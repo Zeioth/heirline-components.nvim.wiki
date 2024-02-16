@@ -24,4 +24,4 @@ spell = { str = "", icon = { kind = "Spellcheck" }, show_empty = true } -- if se
 For example: `mode_text = { pad_text = "right" }`
 
 ## More info
-We ship this default because it fit better on smartphone devices.
+We don't enable `mode_text` by default default because it fit better on smartphone devices.
