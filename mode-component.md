@@ -28,4 +28,4 @@ component.mode(mode_text = { pad_text = "right" })
 To align the text displayed by the component mode to the right.
 
 ## More info
-We don't enable `mode_text` by default default because it fit better on smartphone devices.
+We don't enable `mode_text` by default default because it fits better on smartphone devices.
