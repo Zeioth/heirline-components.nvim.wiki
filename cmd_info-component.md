@@ -20,5 +20,5 @@ search_count = { { icon { kind = "Search", padding = 1 } } -- if set, it display
 
 For example you could explicitly pass a provider to the component to customize its icon.
 ```lua
-component.cmd_info(macro_recording =  { icon { kind = "SomeOtherIcon" } })
+component.cmd_info(macro_recording = { icon { kind = "SomeOtherIcon" } })
 ```
