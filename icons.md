@@ -69,3 +69,5 @@ opts = {
   }
 },
 ```
+
+Note that the default icons we ship require you are using a font from [nerd fonts](https://www.nerdfonts.com/) on your terminal.
