@@ -2,7 +2,7 @@ We link these wiki pages to the readme, to keep it lightweight.
 
 ## statusline components
 
-* fill
+* [fill](https://github.com/Zeioth/heirline-components.nvim/wiki/fill)
 * file_info
 * file_encoding
 * nav
