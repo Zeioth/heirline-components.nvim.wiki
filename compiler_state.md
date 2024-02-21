@@ -1,0 +1,6 @@
+You can add this component to the statusline section of heirline opts.
+```lua
+require("heirline-components.lua").component.compiler_state()
+```
+You will see it spinning while compiler.nvim or overseer.nvim are compiling/running.
+![screenshot_2024-02-21_22-35-37_165490859](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/7679debc-823a-4003-98f1-3cb4cbe4cc88)
