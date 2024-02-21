@@ -16,6 +16,23 @@ We link these wiki pages to the readme, to keep it lightweight.
 * virtualenv
 * [compiler_state](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_state)
 
+### Winbar components
+
+* breadcrumbs_when_inactive
+* breadcrumbs
+
+### Tabline components
+
+* tabline_conditional_padding
+* tabline_buffers 
+* tabline_tabpages
+
+### Statuscolumn components
+
+* foldcolumn
+* numbercolumn
+* signcolumn
+
 ## Available options
 
 * [icons](https://github.com/Zeioth/heirline-components.nvim/wiki/icons)
