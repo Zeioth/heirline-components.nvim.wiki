@@ -18,10 +18,7 @@ macro_recording =  { icon { kind = "MacroRecording", padding = 1 } } -- if set, 
 search_count = { { icon { kind = "Search", padding = 1 } } -- if set, it displays a indicator while navigating search results.
 ```
 
-For example you could explicitly pass them to the component to customize the icons.
+For example you could explicitly pass a provider to the component to customize its icon.
 ```lua
-component.cmd_info(
-  macro_recording =  { icon { kind = "SomeOtherIcon" } }, 
-  search_count = { { icon { kind = "SomeOtherIcon"} }
-)
+component.cmd_info(macro_recording =  { icon { kind = "SomeOtherIcon" } })
 ```
