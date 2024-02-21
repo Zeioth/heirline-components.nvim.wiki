@@ -1,4 +1,4 @@
-We link these wiki pages are the ones we link to the readme.
+We link these wiki pages to the readme.
 
 ## statusline components
 
