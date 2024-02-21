@@ -14,7 +14,7 @@ We link these wiki pages to the readme, to keep it lightweight.
 * treesitter
 * [lsp](https://github.com/Zeioth/heirline-components.nvim/wiki/lsp%E2%80%90component)
 * virtualenv
-* [compiler_state](https://github.com/Zeioth/heirline-components.nvim/wiki/lsp%E2%80%90component)
+* [compiler_state](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_state)
 
 ## Available options
 
