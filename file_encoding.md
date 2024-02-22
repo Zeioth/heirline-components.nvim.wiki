@@ -9,6 +9,6 @@ You will see it like `file format + file encoding`
 These are the available providers for this component and its options.
 
 ```lua
-file_format =  {}   -- if set, displays the OS the file is currently encoded for.
-file_encoding =  {} -- if set, displays the file encoding format.
+file_format =  {}   -- if set, displays the OS the current buffer is currently encoded for.
+file_encoding =  {} -- if set, displays the encoding format the current buffer has currently setted.
 ```
