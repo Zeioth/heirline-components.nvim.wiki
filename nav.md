@@ -17,7 +17,7 @@ scrollbar =  {}  -- if set, displays a interactive square that fills depending t
 ```
 
 ## Examples
-By default all of them are enabled but you could disable the ruler, for example:
+By default all available providers are enabled but you could disable the ruler, for example:
 ```lua
 component.nav({ ruler = false }) -- to disable the ruler
 ```
