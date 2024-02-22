@@ -1,7 +1,7 @@
 You can add this component to the statusline section of heirline opts.
 
 ```lua
-require("heirline-components.lua").component.mode()
+require("heirline-components.all").component.mode()
 ```
 You can see how this component look on the extremes of the next image: It will show blue for normal mode, green for insert mode... etc.
 ![screenshot_2024-02-16_22-42-12_077498229](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/6fd81173-1bd9-4ccf-ab29-7a422aa868f7)
