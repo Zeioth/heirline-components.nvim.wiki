@@ -8,7 +8,7 @@ You can see how this component look on the left of the next image: It will show 
 
 But you can configure it to display other info, like the filename for example
 ```lua
-require("heirline-components.core").component.file_info { filetype = false, filename = {}, file_modified = false }, -- displays icon+filename+ extension
+require("heirline-components.core").component.file_info { filetype = false, filename = {}, file_modified = false }, -- icon+filename+ extension
 require("heirline-components.core").component.file_info { file_icon = {}, filetype = false, filename = false, file_modified = false } -- icon only
 ```
 icon+filename+extension
