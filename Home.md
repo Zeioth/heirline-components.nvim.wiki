@@ -4,7 +4,7 @@ We link these wiki pages to the readme.
 
 * [fill](https://github.com/Zeioth/heirline-components.nvim/wiki/fill)
 * [file_info](https://github.com/Zeioth/heirline-components.nvim/wiki/file_info)
-* [file_encoding](https://github.com/Zeioth/heirline-components.nvim/wiki/file_info)
+* [file_encoding](https://github.com/Zeioth/heirline-components.nvim/wiki/file_encoding)
 * nav
 * [cmd_info](https://github.com/Zeioth/heirline-components.nvim/wiki/cmd_info-component)
 * [mode](https://github.com/Zeioth/heirline-components.nvim/wiki/mode-component)
