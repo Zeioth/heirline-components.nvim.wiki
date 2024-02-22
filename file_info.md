@@ -1,15 +1,15 @@
 You can add this component to the statusline section of heirline opts.
 
 ```lua
-require("heirline-components.lua").component.file_info()
+require("heirline-components.all").component.file_info()
 ```
 You can see how this component look on the left of the next image: It will show a icon + the filetype your are currently editing.
 ![screenshot_2024-02-22_15-44-22_423566185](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/c30f8384-4c9f-4bdd-a501-b73cf99f92a0)
 
 But you can configure it to display other info, like the filename for example
 ```lua
-require("heirline-components.core").component.file_info { filetype = false, filename = {}, file_modified = false }, -- icon+filename+ extension
-require("heirline-components.core").component.file_info { file_icon = {}, filetype = false, filename = false, file_modified = false } -- icon only
+require("heirline-components.all").component.file_info { filetype = false, filename = {}, file_modified = false }, -- icon+filename+ extension
+require("heirline-components.all").component.file_info { file_icon = {}, filetype = false, filename = false, file_modified = false } -- icon only
 ```
 icon+filename+extension
 ![screenshot_2024-02-22_15-52-31_278241997](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/de6ad94f-76d4-4631-a8b8-2f3e9abb861e)
