@@ -16,6 +16,7 @@ percentage =  {} -- if set, displays the current navigation percentage.
 scrollbar =  {}  -- if set, displays a interactive square that fills depending the point of the document you are.
 ```
 
+## Examples
 By default all of them are enabled but you could disable the ruler, for example:
 ```lua
 component.nav({ ruler = false }) -- to disable the ruler
