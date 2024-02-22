@@ -1,7 +1,7 @@
 You can add this component to the statusline section of heirline opts.
 
 ```lua
-require("heirline-components.lua").component.cmd_info()
+require("heirline-components.all").component.cmd_info()
 ```
 You can see how this component look on the center of the next image: When you search text it will show the number of results.
 ![screenshot_2024-02-21_22-19-52_734842388](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/f0a14dc7-a732-46ab-bc94-a060ea3c1dce)
