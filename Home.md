@@ -3,7 +3,7 @@ We link these wiki pages to the readme.
 ## statusline components
 
 * [fill](https://github.com/Zeioth/heirline-components.nvim/wiki/fill)
-* file_info
+* [file_info](https://github.com/Zeioth/heirline-components.nvim/wiki/file_info)
 * file_encoding
 * nav
 * [cmd_info](https://github.com/Zeioth/heirline-components.nvim/wiki/cmd_info-component)
