@@ -3,7 +3,7 @@ You can add this component to the statusline section of heirline opts.
 ```lua
 require("heirline-components.lua").component.file_info()
 ```
-You can see how this component look on the left of the next image: It will show the filetype your are currently editing + icon.
+You can see how this component look on the left of the next image: It will show a icon + the filetype your are currently editing.
 ![screenshot_2024-02-22_15-44-22_423566185](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/c30f8384-4c9f-4bdd-a501-b73cf99f92a0)
 
 But you can configure it to display other info, like the filename for example
