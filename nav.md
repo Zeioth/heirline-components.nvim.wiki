@@ -23,6 +23,6 @@ component.nav({ ruler = false }) -- to disable the ruler
 ```
 Or change colors
 ```lua
-component.nav({ scrollbar = { hl = { bg = #e06c75 } } }) -- to define a custom color for the provider scrollbar.
-component.nav({ hl = { bg = #111111 } })                 -- to define a custom color for the entire component.
+component.nav({ scrollbar = { hl = { bg = "#e06c75" } } }) -- to define a custom color for the provider scrollbar.
+component.nav({ hl = { bg = "#111111" } })                 -- to define a custom color for the entire component.
 ```
