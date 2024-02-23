@@ -38,7 +38,7 @@ component.tabline_conditional_padding({ condition = function() end })
 ```
 
 Or how the padding is applied with
-```
+```lua
 component.tabline_conditional_padding({ provider = function() end })
 ```
 
