@@ -27,7 +27,11 @@ update = { "User", pattern = "GitSignsUpdate" },                             -- 
 init = require("heirline-components.all").init.update_events { "BufEnter" }, -- what happens when the component starts.
 ```
 
-For example you could explicitly pass a provider to the component to customize its icon.
+For example you could explicitly pass the provider git_add to disable its icon.
 ```lua
-component.git_branch(git_branch = { icon { kind = "SomeOtherIcon" } })
+component.git_diff(git_add = { icon = false })
+```
+Or disable that provider entirely
+```lua
+component.git_diff(git_add = false)
 ```
