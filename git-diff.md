@@ -1,7 +1,7 @@
 You can add this component to the statusline section of heirline opts.
 
 ```lua
-require("heirline-components.all").component.git_branch()
+require("heirline-components.all").component.git_diff()
 ```
 You can see how this component look on the left of the next image: It displays the current changes of your git repository.
 ![screenshot_2024-02-23_17-20-17_086835631](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/5c1990dc-15ed-4781-ac07-755d8a24e8b8)
