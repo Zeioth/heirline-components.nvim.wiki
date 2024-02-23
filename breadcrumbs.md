@@ -4,7 +4,7 @@ You can add this component to the winbar section of heirline opts.
 require("heirline-components.all").component.breadcrumbs()
 ```
 It displays breadcrumbs indicating where the cursor currently is, symbol wise.
-![screenshot_2024-02-23_20-42-42_773737212](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/1a626e79-6611-405a-b1d7-eaf32d072eda)
+![screenshot_2024-02-23_20-51-06_960201177](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/3da9c64c-68b0-4dc5-86ad-26de7dcd2bc7)
 
 ## Available providers
 These are the available providers for this component and its options.
