@@ -31,6 +31,7 @@ end,
 hl = { bg = "tabline_bg" },
 ```
 
+## Examples
 For example you could change the condition with
 ```lua
 component.tabline_conditional_padding({ condition = function() end })
