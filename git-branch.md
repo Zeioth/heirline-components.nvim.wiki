@@ -18,7 +18,7 @@ surround = {
   color = "git_branch_bg",                                                   -- you can set a custom background color, for eample "#444444".
   condition = require("heirline-components.all").condition.is_git_repo       -- a function that determines when to display the component.
 },
-hl = hl.get_attributes "git_branch",                                         -- you can specify your own hilight group here.
+hl = hl.get_attributes "git_branch",                                         -- you can specify your own highlight group here.
 on_click = { name = "<your_event_name", callback = function() end }          -- what happens when you click the component.
 update = { "User", pattern = "GitSignsUpdate" },                             -- events that make the component refresh.
 init = require("heirline-components.all").init.update_events { "BufEnter" }, -- what happens when the component starts.
