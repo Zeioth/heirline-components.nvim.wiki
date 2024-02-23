@@ -8,12 +8,12 @@ We link these wiki pages to the readme.
 * [nav](https://github.com/Zeioth/heirline-components.nvim/wiki/nav)
 * [cmd_info](https://github.com/Zeioth/heirline-components.nvim/wiki/cmd_info-component)
 * [mode](https://github.com/Zeioth/heirline-components.nvim/wiki/mode-component)
-* git_branch
-* git_diff
-* diagnostics
-* treesitter
+* [git_branch](https://github.com/Zeioth/heirline-components.nvim/wiki/git-branch)
+* [git_diff](https://github.com/Zeioth/heirline-components.nvim/wiki/git-diff)
+* [diagnostics](https://github.com/Zeioth/heirline-components.nvim/wiki/diagnostics)
+* [treesitter](https://github.com/Zeioth/heirline-components.nvim/wiki/treesitter)
 * [lsp](https://github.com/Zeioth/heirline-components.nvim/wiki/lsp%E2%80%90component)
-* virtualenv
+* [virtualenv](https://github.com/Zeioth/heirline-components.nvim/wiki/virtualenv)
 * [compiler_state](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_state)
 
 ### winbar components
