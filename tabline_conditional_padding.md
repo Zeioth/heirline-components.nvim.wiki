@@ -13,6 +13,7 @@ If we open nerdtree, it will apply padding to the tab name:
 These are the available providers for this component and its options.
 
 ```lua
+-- If it returns 1 or more, add padding. If return false, don't.
 condition = function(self)
   self.winid = vim.api.nvim_tabpage_list_wins(0)[1]
   local pattern = (opts and opts.pattern) or {
