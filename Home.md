@@ -18,20 +18,20 @@ We link these wiki pages to the readme.
 
 ### winbar components
 
-* breadcrumbs_when_inactive
-* breadcrumbs
+* [breadcrumbs_when_inactive](https://github.com/Zeioth/heirline-components.nvim/wiki/breadcrumbs_when_inactive)
+* [breadcrumbs](https://github.com/Zeioth/heirline-components.nvim/wiki/breadcrumbs)
 
 ### tabline components
 
-* tabline_conditional_padding
-* tabline_buffers 
-* tabline_tabpages
+* [tabline_conditional_padding](https://github.com/Zeioth/heirline-components.nvim/wiki/tabline_conditional_padding)
+* [tabline_buffers](https://github.com/Zeioth/heirline-components.nvim/wiki/tabline_buffers)
+* [tabline_tabpages](https://github.com/Zeioth/heirline-components.nvim/wiki/tabline_tabpages)
 
 ### statuscolumn components
 
-* foldcolumn
-* numbercolumn
-* signcolumn
+* [foldcolumn](https://github.com/Zeioth/heirline-components.nvim/wiki/foldcolumn)
+* [numbercolumn](https://github.com/Zeioth/heirline-components.nvim/wiki/numbercolumn)
+* [signcolumn](https://github.com/Zeioth/heirline-components.nvim/wiki/signcolumn)
 
 ## Available options
 
