@@ -44,3 +44,10 @@ hl = function(self)
 end,
 surround = false,
 ```
+
+## Examples
+In this example we use the provider file_icon to disable the icon.
+
+```lua
+component.tabline_conditional_padding(file_icon = false)
+```
