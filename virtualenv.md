@@ -1,7 +1,7 @@
 You can add this component to the statusline section of heirline opts.
 
 ```lua
-require("heirline-components.all").component.treesitter()
+require("heirline-components.all").component.virtual_env()
 ```
 It displays a indicator when a virtual_env is enabled in the current working directory.
 ![screenshot_2024-02-23_18-53-51_526956578](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/0c6d6d2e-5e81-4c7e-b894-5a209ff791b2)
