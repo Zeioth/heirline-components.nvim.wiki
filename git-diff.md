@@ -4,7 +4,7 @@ You can add this component to the statusline section of heirline opts.
 require("heirline-components.all").component.git_diff()
 ```
 You can see how this component look on the left of the next image: It displays the current changes of your git repository.
-![screenshot_2024-02-23_17-20-17_086835631](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/5c1990dc-15ed-4781-ac07-755d8a24e8b8)
+![screenshot_2024-02-23_18-01-20_442823667](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/4d5fd671-f3ff-4bdb-91f0-d3417269d883)
 
 If you click this area, it will display the `git diff` of every file.
 ![screenshot_2024-02-23_17-21-10_851445367](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/bf7031b5-4a9e-45e0-9479-1117070208c6)
