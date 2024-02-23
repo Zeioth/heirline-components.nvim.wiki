@@ -21,15 +21,15 @@ icon only
 These are the available providers for this component and its options.
 
 ```lua
-file_icon = { -- if set, displays a icon depending the current filetype.
+file_icon = {                           -- if set, displays a icon depending the current filetype.
   hl = hl.file_icon "statusline",
   padding = { left = 1, right = 1 },
   condition = condition.is_file
 },
-filename = false, -- if set, displays the filename.
-filetype = {}, -- if set, displays the filetype.
-file_modified = false, -- if set, displays a white dot if the file has been modified.
-file_read_only = { -- if set, displays a lock icon if the file is read only.
+filename = false,                       -- if set, displays the filename.
+filetype = {},                          -- if set, displays the filetype.
+file_modified = false,                  -- if set, displays a white dot if the file has been modified.
+file_read_only = {                      -- if set, displays a lock icon if the file is read only.
   padding = { left = 1, right = 1 },
   condition = condition.is_file
 },
