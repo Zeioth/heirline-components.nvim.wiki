@@ -20,7 +20,7 @@ HINT = {icon = { kind = "DiagnosticHint", padding = { left = 1, right = 1 } },},
 surround = {
   separator = "left",                                                        -- where to add the separator.
   color = "diagnostics_bg",                                                  -- you can set a custom background color, for eample "#444444".
-  condition = require("heirline-components.all").condition.has_diagnostics   -- a function that determines when to display the git branch indicator.
+  condition = require("heirline-components.all").condition.has_diagnostics   -- a function that determines when to display the component.
 },
 hl = hl.get_attributes "diagnostics",                                        -- you can specify your own hilight group here.
 on_click = { name = "<your_event_name", callback = function() end }          -- what happens when you click the component.
