@@ -3,7 +3,7 @@ You can add this component to the tabline section of heirline opts.
 ```lua
 require("heirline-components.all").component.tabline_conditional_padding()
 ```
-It displays applies padding under certain conditions. For example, given the next screenshot
+It applies padding under certain conditions. For example, given the next screenshot
 ![screenshot_2024-02-23_21-43-06_942302604](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/adb820d8-25df-4f69-97d1-d9392bc9a390)
 
 If we open nerdtree, it will apply padding to the tab name:
