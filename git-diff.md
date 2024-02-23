@@ -18,7 +18,7 @@ changed = { icon = { kind = "GitChange", padding = { left = 1, right = 1 } }, },
 removed = { icon = { kind = "GitDelete", padding = { left = 1, right = 1 } }, }, -- If set, displays icon+n of removed lines.
 surround = {
   separator = "left",                                                        -- where to add the separator.
-  color = "git_diff_bg",                                                     -- you can set a custom background color, for eample "#444444".
+  color = "git_diff_bg",                                                     -- you can set a custom background color, for example "#444444".
   condition = require("heirline-components.all").condition.git_changed       -- a function that determines when to display the component.
 },
 hl = hl.get_attributes "git_diff",                                           -- you can specify your own highlight group here.
