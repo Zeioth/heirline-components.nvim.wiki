@@ -23,7 +23,7 @@ update = { "OptionSet", pattern = "syntax" },                                   
 init = init.update_events { "BufEnter" }
 ```
 
-For example you could change the text displayed when treesitter is enabled.
+For example you could change the text displayed when treesitter is enabled
 ```lua
 component.treesitter(str = { str = { str = "Treesitter ON" } })
 ```
