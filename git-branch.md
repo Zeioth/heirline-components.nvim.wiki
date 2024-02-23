@@ -16,7 +16,7 @@ git_branch = { icon = { kind = "GitBranch", padding = { right = 1 } } }      -- 
 surround = {
   separator = "left",                                                        -- where to add the separator.
   color = "git_branch_bg",                                                   -- you can set a custom background color, for eample "#444444".
-  condition = require("heirline-components.all").condition.is_git_repo       -- a function that determines when to display the git branch indicator.
+  condition = require("heirline-components.all").condition.is_git_repo       -- a function that determines when to display the component.
 },
 hl = hl.get_attributes "git_branch",                                         -- you can specify your own hilight group here.
 on_click = { name = "<your_event_name", callback = function() end }          -- what happens when you click the component.
