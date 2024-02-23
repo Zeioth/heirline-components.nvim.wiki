@@ -1,0 +1,26 @@
+You can add this component to the statusline section of heirline opts.
+
+```lua
+require("heirline-components.all").component.treesitter()
+```
+It displays a indicator when a virtual_env is enabled in the current working directory.
+
+![screenshot_2024-02-23_18-47-43_386312174](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/64d88eda-6d5e-46c4-8824-cb47b3e311e4)
+
+## Available providers
+These are the available providers for this component and its options.
+
+```lua
+virtual_env = { icon = { kind = "Environment", padding = { right = 1 } } },       -- icon to display.
+surround = {
+  separator = "right",                                                            -- where to add the separator.
+  color = "virtual_env_bg",                                                       -- you can set a custom background color, for eample "#444444".
+  condition = require("heirline-components.all").condition.has_virtual_env        -- a function that determines when to display the component.
+},
+hl = hl.get_attributes "virtual_env",                                             -- you can specify your own hilight group here.
+```
+
+For example you could change the text displayed when treesitter is enabled
+```lua
+component.treesitter(str = { str = { str = "Treesitter ON" } })
+```
