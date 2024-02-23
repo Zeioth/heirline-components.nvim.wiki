@@ -22,5 +22,5 @@ hl = hl.get_attributes "virtual_env",                                           
 
 For example you could change the text displayed when treesitter is enabled
 ```lua
-component.treesitter(str = { str = { str = "Treesitter ON" } })
+component.virtual_env(virtual_env = { icon = { kind = "MyIcon" } })
 ```
