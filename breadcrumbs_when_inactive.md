@@ -13,7 +13,7 @@ You must pass this component to heirline in the right order. For example:
 winbar = {
   init = function(self) self.bufnr = vim.api.nvim_get_current_buf() end,
   fallthrough = false,
-  lib.component.breadcrumbs_when_inactive(),
+  lib.component.breadcrumbs_when_inactive(), -- optional
   lib.component.breadcrumbs(),
 },
 ```
