@@ -11,8 +11,8 @@ by default it uses all available providers. (line number + percentage + progress
 These are the available providers for this component and its options.
 
 ```lua
-ruler = {}, -- if set, displays the current line number and column
-percentage = { padding = { left = 1 } }, -- if set, displays the current navigation percentage.
+ruler = {},                                                        -- if set, displays the current line number and column
+percentage = { padding = { left = 1 } },                           -- if set, displays the current navigation percentage.
 scrollbar = { padding = { left = 1 }, hl = { fg = "scrollbar" } }, -- if set, displays a interactive square that fills depending the point of the document you are.
 surround = { separator = "right", color = "nav_bg" },
 hl = hl.get_attributes "nav",
