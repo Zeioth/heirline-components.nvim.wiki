@@ -14,14 +14,14 @@ These are the available providers for this component and its options.
 ```lua
 git_branch = { icon = { kind = "GitBranch", padding = { right = 1 } } } -- if set, it displays the current 
 surround = {
-  separator = "left", -- where to add the separator
-  color = "git_branch_bg", -- you can set a custom background color, for eample as "#444444"
-  condition = require("heirline-components.all").condition.is_git_repo -- a function that determines when to display the git branch indicator.
+  separator = "left",                                                   -- where to add the separator
+  color = "git_branch_bg",                                              -- you can set a custom background color, for eample as "#444444"
+  condition = require("heirline-components.all").condition.is_git_repo  -- a function that determines when to display the git branch indicator.
 },
-hl = hl.get_attributes "git_branch", -- you can specify your own hilight group here.
-on_click = { name = "<your_event_name", callback = function() end } -- what happens when you click the component
-update = { "User", pattern = "GitSignsUpdate" }, -- events that make the component refresh
-init = init.update_events { "BufEnter" }, -- what happens when the component starts
+hl = hl.get_attributes "git_branch",                                    -- you can specify your own hilight group here.
+on_click = { name = "<your_event_name", callback = function() end }     -- what happens when you click the component
+update = { "User", pattern = "GitSignsUpdate" },                        -- events that make the component refresh
+init = init.update_events { "BufEnter" },                               -- what happens when the component starts
 ```
 
 For example you could explicitly pass a provider to the component to customize its icon.
