@@ -17,9 +17,19 @@ require("heirline-components.core").component.mode { mode_text = {}, surround = 
 These are the available providers for this component and its options.
 
 ```lua
-mode_text =  { pad_text = "center" } -- if set, displays text.
-paste =  { str = "", icon = { kind = "Paste" }, show_empty = true } -- if set, displays if paste is enabled.
-spell = { str = "", icon = { kind = "Spellcheck" }, show_empty = true } -- if set, displays if spellcheck is on.
+mode_text =  { pad_text = "center" }                                     -- if set, displays text.
+paste =  { str = "", icon = { kind = "Paste" }, show_empty = true }      -- if set, displays if paste is enabled.
+spell = { str = "", icon = { kind = "Spellcheck" }, show_empty = true }  -- if set, displays if spellcheck is on.
+surround = {
+  separator = "left",                              -- where to add the separator.
+  color = hl.mode_bg,                              -- you can set a custom background color, for example "#444444".
+  update = {  "ModeChanged", pattern = "*:*" } },  -- events that make the surround provider refresh.
+hl = hl.get_attributes "mode",                     -- you can specify your own highlight group here.
+update = {
+  "ModeChanged",
+  pattern = "*:*",
+  callback = vim.schedule_wrap(function() vim.cmd.redrawstatus() end),
+},
 ```
 For example to use the component `mode` with the provider `mode_text` and its option `pad_text` you could do: 
 ```lua
