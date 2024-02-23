@@ -14,7 +14,7 @@ These are the available providers for this component and its options.
 str = { str = "TS", icon = { kind = "ActiveTS", padding = { right = 1 } } },      -- String and icon to display.
 surround = {
   separator = "right",                                                            -- where to add the separator.
-  color = "treesitter_bg",                                                        -- you can set a custom background color, for eample "#444444".
+  color = "treesitter_bg",                                                        -- you can set a custom background color, for example "#444444".
   condition = require("heirline-components.all").condition.treesitter_available   -- a function that determines when to display the component.
 },
 hl = hl.get_attributes "diagnostics",                                             -- you can specify your own highlight group here.
