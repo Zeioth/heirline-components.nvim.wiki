@@ -12,7 +12,7 @@ If you click this area, it will display the `git log` of every branch.
 These are the available providers for this component and its options.
 
 ```lua
-git_branch = { icon = { kind = "GitBranch", padding = { right = 1 } } } -- if set, it displays the current 
+git_branch = { icon = { kind = "GitBranch", padding = { right = 1 } } } -- if set, it displays a icon in front of the branch 
 surround = {
   separator = "left",                                                   -- where to add the separator
   color = "git_branch_bg",                                              -- you can set a custom background color, for eample as "#444444"
