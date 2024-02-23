@@ -26,7 +26,7 @@ surround = {
   update = {  "ModeChanged", pattern = "*:*" } },  -- events that make the surround provider refresh.
 hl = hl.get_attributes "mode",                     -- you can specify your own highlight group here.
 update = {
-  "ModeChanged",
+  "ModeChanged",                                   -- events that make this component refresh.
   pattern = "*:*",
   callback = vim.schedule_wrap(function() vim.cmd.redrawstatus() end),
 },
