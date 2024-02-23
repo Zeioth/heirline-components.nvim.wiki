@@ -4,8 +4,7 @@ You can add this component to the statusline section of heirline opts.
 require("heirline-components.all").component.treesitter()
 ```
 It displays a indicator when a virtual_env is enabled in the current working directory.
-
-![screenshot_2024-02-23_18-47-43_386312174](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/64d88eda-6d5e-46c4-8824-cb47b3e311e4)
+![screenshot_2024-02-23_18-53-51_526956578](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/0c6d6d2e-5e81-4c7e-b894-5a209ff791b2)
 
 ## Available providers
 These are the available providers for this component and its options.
