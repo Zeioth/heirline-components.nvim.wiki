@@ -23,7 +23,7 @@ update = { "OptionSet", pattern = "syntax" },                                   
 init = init.update_events { "BufEnter" }
 ```
 
-For example you could explicitly disable all the providers of this component except errors.
+For example you could change the text displayed when treesitter is enabled.
 ```lua
-component.diagnostics(ERROR = {}, WARN = false, INFO = false, HINT = false)
+component.treesitter(str = { str = { str = "Treesitter ON" } })
 ```
