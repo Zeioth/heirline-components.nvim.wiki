@@ -13,7 +13,7 @@ These are the available providers for this component and its options.
 virtual_env = { icon = { kind = "Environment", padding = { right = 1 } } },       -- icon to display.
 surround = {
   separator = "right",                                                            -- where to add the separator.
-  color = "virtual_env_bg",                                                       -- you can set a custom background color, for eample "#444444".
+  color = "virtual_env_bg",                                                       -- you can set a custom background color, for example "#444444".
   condition = require("heirline-components.all").condition.has_virtual_env        -- a function that determines when to display the component.
 },
 hl = hl.get_attributes "virtual_env",                                             -- you can specify your own highlight group here.
