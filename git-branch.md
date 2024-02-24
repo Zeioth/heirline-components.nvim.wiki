@@ -28,3 +28,6 @@ For example you could explicitly pass a provider to the component to customize i
 ```lua
 component.git_branch(git_branch = { icon = { kind = "SomeOtherIcon" } })
 ```
+
+## More info
+This component won't display if you don't have the plugin [gitsigns](https://github.com/lewis6991/gitsigns.nvim).
