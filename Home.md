@@ -13,7 +13,7 @@ We link these wiki pages to the readme.
 * [diagnostics](https://github.com/Zeioth/heirline-components.nvim/wiki/diagnostics)
 * [treesitter](https://github.com/Zeioth/heirline-components.nvim/wiki/treesitter)
 * [lsp](https://github.com/Zeioth/heirline-components.nvim/wiki/lsp%E2%80%90component)
-* [virtual_env](https://github.com/Zeioth/heirline-components.nvim/wiki/virtualenv)
+* [virtual_env](https://github.com/Zeioth/heirline-components.nvim/wiki/virtual_env)
 * [compiler_state](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_state)
 
 ### winbar components
