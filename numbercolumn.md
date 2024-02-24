@@ -1,7 +1,7 @@
 You can add this component to the statuscolumn section of heirline opts.
 
 ```lua
-require("heirline-components.all").component.foldcolumn()
+require("heirline-components.all").component.numbercolumn()
 ```
 On the left side of the image you can see it displays a numeric indicator of every line on the statuscolumn area.
 ![screenshot_2024-02-24_01-05-22_687350617](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/a13c9dd0-7635-4fe4-99b2-8e0d4582fa71)
