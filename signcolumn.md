@@ -3,7 +3,7 @@ You can add this component to the statuscolumn section of heirline opts.
 ```lua
 require("heirline-components.all").component.signcolumn()
 ```
-On the left side of the image you can see it displays a vertical highlight indicating the lines that have been modified since the last commit.
+On the left side of the image you can see it displays a vertical highlight indicating the lines that have been modified since the last commit (hunk).
 ![screenshot_2024-02-24_01-12-46_770072633](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/df4c5a29-7a9e-40d2-bc89-09ebc3109b78)
 
 If you click it, it will display it on detail.
