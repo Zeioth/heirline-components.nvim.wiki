@@ -16,16 +16,16 @@ We link these wiki pages to the readme.
 * [virtual_env](https://github.com/Zeioth/heirline-components.nvim/wiki/virtual_env)
 * [compiler_state](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_state)
 
-### winbar components
-
-* [breadcrumbs_when_inactive](https://github.com/Zeioth/heirline-components.nvim/wiki/breadcrumbs_when_inactive)
-* [breadcrumbs](https://github.com/Zeioth/heirline-components.nvim/wiki/breadcrumbs)
-
 ### tabline components
 
 * [tabline_conditional_padding](https://github.com/Zeioth/heirline-components.nvim/wiki/tabline_conditional_padding)
 * [tabline_buffers](https://github.com/Zeioth/heirline-components.nvim/wiki/tabline_buffers)
 * [tabline_tabpages](https://github.com/Zeioth/heirline-components.nvim/wiki/tabline_tabpages)
+
+### winbar components
+
+* [breadcrumbs_when_inactive](https://github.com/Zeioth/heirline-components.nvim/wiki/breadcrumbs_when_inactive)
+* [breadcrumbs](https://github.com/Zeioth/heirline-components.nvim/wiki/breadcrumbs)
 
 ### statuscolumn components
 
