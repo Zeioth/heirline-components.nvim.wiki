@@ -2,9 +2,9 @@ We link these wiki pages to the readme.
 
 ### tabline components
 
-* [tabline_conditional_padding](https://github.com/Zeioth/heirline-components.nvim/wiki/tabline_conditional_padding)
 * [tabline_buffers](https://github.com/Zeioth/heirline-components.nvim/wiki/tabline_buffers)
 * [tabline_tabpages](https://github.com/Zeioth/heirline-components.nvim/wiki/tabline_tabpages)
+* [tabline_conditional_padding](https://github.com/Zeioth/heirline-components.nvim/wiki/tabline_conditional_padding)
 
 ### winbar components
 
