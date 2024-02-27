@@ -4,7 +4,7 @@ You can add this component to the statusline section of heirline opts.
 require("heirline-components.all").component.lsp()
 ```
 You can see how this component look on the right of the next image: It will show the currently loaded lsp clients.
-![screenshot_2024-02-27_19-08-24_496835658](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/eddbb2af-5708-4c1d-b94a-4dce4f2f4497)
+![screenshot_2024-02-27_19-15-13_332762773](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/62da0d3e-3f26-4ba1-a1bb-69acf27ccc68)
 While the clients are loading, you will see a % load indicator.
 ![screenshot_2024-02-27_19-07-18_634049513](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/8a6d3702-52a2-4aae-9779-5cffb8abb0fe)
 
