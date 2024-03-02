@@ -8,6 +8,9 @@ It displays a indicator per opened buffer in the current tab.
 
 Clicking x, will close the specified buffer.
 
+## Integrations
+If you have the plugin [mini.bufremove](https://github.com/echasnovski/mini.bufremove) installed, it will be used to decide what buffer will get the focus when you close a buffer. If you don't have it, the behavior will be the default of Neovim.
+
 ## Available providers
 These are the available providers for this component and its options.
 
