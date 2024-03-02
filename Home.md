@@ -33,6 +33,9 @@ We link these wiki pages to the readme.
 * [virtual_env](https://github.com/Zeioth/heirline-components.nvim/wiki/virtual_env)
 * [compiler_state](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_state)
 
+## Extra libraries
+
+* [buffer](https://github.com/Zeioth/heirline-components.nvim/wiki/buffer)
 
 ## Available options
 
