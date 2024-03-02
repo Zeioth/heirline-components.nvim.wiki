@@ -3,6 +3,8 @@
 * You can call the functions from `heirline-components.buffer` to manipulate your tabline.
 * This is handy to perform operations over the tabline.
 
+## Available functions
+
 | Function | Description |
 |-----------|-------------|
 | move |  |
@@ -15,3 +17,5 @@
 | close_right |  |
 | sort |  |
 | close tab |  |
+
+## Example keymappings
