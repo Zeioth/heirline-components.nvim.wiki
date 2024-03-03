@@ -7,7 +7,7 @@ On the left side of the image you can see it displays a numeric indicator of eve
 ![screenshot_2024-02-24_01-05-22_687350617](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/a13c9dd0-7635-4fe4-99b2-8e0d4582fa71)
 
 Clicking a line number, will toggle a break point.
-![screenshot_2024-03-03_21-47-54_977695709](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/155cf522-d3bc-4762-98d4-8ded764c2eda)
+![screenshot_2024-03-03_21-48-30_377182841](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/9bf894e3-3320-46f4-a424-21b32ab5a1df)
 
 ## Available providers
 These are the available providers for this component and its options.
