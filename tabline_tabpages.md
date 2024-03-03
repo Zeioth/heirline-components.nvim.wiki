@@ -12,7 +12,9 @@ Clicking x, will close the specified tab.
 These are the available providers for this component and its options.
 
 ```lua
--- Note: We don't currently expose the provider for creating the tabpages.
+-- Note: We don't currently expose the provider for creating the tabpages,
+--       or the close button, so you can only customize the condition.
+
 condition = function() -- display if more than 1 tab.
   return #vim.api.nvim_list_tabpages() > 1
 end,
