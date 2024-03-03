@@ -17,11 +17,8 @@ numbercolumn = { padding = { right = 1 } },
 condition = condition.numbercolumn_enabled,
 on_click = {
   name = "line_click",
-  callback = function(...)
-    local args = core_utils.statuscolumn_clickargs(...)
-    if args.mods:find "c" then
-      if is_available "nvim-dap" then require("dap").toggle_breakpoint() end
-    end
+  callback = function()
+    pcall(function() require("dap").toggle_breakpoint() end)
   end,
 },
 ```
