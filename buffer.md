@@ -1,7 +1,7 @@
 You can call the functions from `heirline-components.buffer` to manipulate your tabline from your keymappings, or just from lua.
 
 ## Available functions
-To learn about all accepted parameters, check [buffer.lua](https://github.com/Zeioth/heirline-components.nvim/blob/main/lua/heirline-components/buffer.lua).
+These are user friendly descriptions. To learn about all accepted parameters, check [buffer.lua](https://github.com/Zeioth/heirline-components.nvim/blob/main/lua/heirline-components/buffer.lua).
 
 | Function | Description |
 |-----------|-------------|
