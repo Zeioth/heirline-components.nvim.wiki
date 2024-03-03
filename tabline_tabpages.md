@@ -12,13 +12,13 @@ Clicking x, will close the specified tab.
 These are the available providers for this component and its options.
 
 ```lua
-tabpages = heirline.make_tablist {
+heirline.make_tablist { -- tabpages
   provider = provider.tabnr(),
   hl = function(self)
     return hl.get_attributes(heirline.tab_type(self, "tab"), true)
   end,
 },
-close_button = {
+{ -- close button
   provider = provider.close_button {
     kind = "TabClose",
     padding = { left = 1, right = 1 },
