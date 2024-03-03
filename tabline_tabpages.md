@@ -12,23 +12,7 @@ Clicking x, will close the specified tab.
 These are the available providers for this component and its options.
 
 ```lua
-heirline.make_tablist { -- tabpages
-  provider = provider.tabnr(),
-  hl = function(self)
-    return hl.get_attributes(heirline.tab_type(self, "tab"), true)
-  end,
-},
-{ -- close button
-  provider = provider.close_button {
-    kind = "TabClose",
-    padding = { left = 1, right = 1 },
-  },
-  hl = hl.get_attributes("tab_close", true),
-  on_click = {
-    callback = function() utils.close_tab() end,
-    name = "heirline_tabline_close_tab_callback",
-  },
-},
+-- Note: We don't currently expose the provider for creating the tabpages.
 condition = function() -- display if more than 1 tab.
   return #vim.api.nvim_list_tabpages() > 1
 end,
