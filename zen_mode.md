@@ -10,4 +10,4 @@ You can click the zen_mode button to toggle zen mode.
 As in this example
 ![screenshot_2024-03-12_21-58-03_223713385](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/e29a5129-1ae6-4e19-8f72-ae10c9c4d041)
 
-Be aware depending your heirline/zen_mode settings, you might not see the winbar during zen_mode. If that's your case you will have to run `:ZenToggle` when you want to exit.
+Be aware depending your heirline/zen_mode settings, you winbar might not be displayed during zen_mode. If that's your case you will have to run `:ZenToggle` when you want to exit.
