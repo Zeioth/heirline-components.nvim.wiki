@@ -27,6 +27,6 @@ You can change the symbols displayed in the component in your config of the plug
 ```lua
 -- Show only functions
 filter_kind = {
-  "Function",
+  "Function"
 },
 ```
