@@ -1,6 +1,6 @@
 You can add this component to the winbar section of heirline opts.
 ```lua
-require("heirline-components.all").component.zen_mode()
+require("heirline-components.all").component.write_buffer()
 ```
 
 You can click the write buffer button to write the current buffer
