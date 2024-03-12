@@ -8,8 +8,17 @@ We link these wiki pages to the readme.
 
 ### winbar components
 
-* [breadcrumbs_when_inactive](https://github.com/Zeioth/heirline-components.nvim/wiki/breadcrumbs_when_inactive)
+* [winbar_when_inactive](https://github.com/Zeioth/heirline-components.nvim/wiki/winbar_when_inactive)
 * [breadcrumbs](https://github.com/Zeioth/heirline-components.nvim/wiki/breadcrumbs)
+* [compiler_play](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_play)
+* [compiler_stop](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_stop)
+* [compiler_redo](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_redo)
+* [compiler_build_type](https://github.com/Zeioth/heirline-components.nvim/wiki/compiler_build_type)
+* [neotree](https://github.com/Zeioth/heirline-components.nvim/wiki/neotree)
+* [aerial](https://github.com/Zeioth/heirline-components.nvim/wiki/aerial)
+* [zen_mode](https://github.com/Zeioth/heirline-components.nvim/wiki/zen_mode)
+* [write_buffer](https://github.com/Zeioth/heirline-components.nvim/wiki/write_buffer)
+* [write_all_buffers](https://github.com/Zeioth/heirline-components.nvim/wiki/write_all_buffers)
 
 ### statuscolumn components
 
