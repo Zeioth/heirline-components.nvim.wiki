@@ -3,7 +3,7 @@ You can add this component to the winbar section of heirline opts.
 require("heirline-components.all").component.neotree()
 ```
 
-You can click the neotree button to toggle neotree. It's the first icon from the left.
+You can click the neotree button to toggle neotree. It's the first icon on the left.
 ![screenshot_2024-03-12_21-45-46_926452484](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/e0f8aee9-976a-4d11-9be4-6b1b780e6ebb)
 
 
