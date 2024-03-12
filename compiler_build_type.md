@@ -4,7 +4,7 @@ You can add this component to the winbar section of heirline opts.
 require("heirline-components.all").component.compiler_build_type()
 ```
 
-A clickable label that display the current build type of your build automation utility when using [compiler.nvim](https://github.com/Zeioth/compiler.nvim).
+A clickable label that display the current build type of your build automation utility when using [compiler.nvim](https://github.com/Zeioth/compiler.nvim). It's the third icon from the right.
 ![screenshot_2024-03-12_21-45-46_926452484](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/cd9f3f5f-fd6e-4294-8dce-ed99c3db99e9)
 
 You can click it to toggle from `release` to `debug`.
