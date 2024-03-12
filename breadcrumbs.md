@@ -20,3 +20,13 @@ For example you could change the highlights
 ```lua
 component.breadcrumbs { hl = <your_highlights> }
 ```
+
+## More info
+You can change the symbols displayed in the component in your config of the plugin `aerial`
+
+```lua
+-- Show only functions
+filter_kind = {
+  "Function",
+},
+```
