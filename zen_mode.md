@@ -3,7 +3,7 @@ You can add this component to the winbar section of heirline opts.
 require("heirline-components.all").component.zen_mode()
 ```
 
-You can click the zen_mode button to toggle zen mode.
+You can click the zen_mode button to toggle zen mode
 
 ![screenshot_2024-03-12_21-58-47_927337723](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/1180adcf-93d2-4b1f-af5a-bf4be1a5d03a)
 
