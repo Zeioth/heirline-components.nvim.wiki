@@ -29,5 +29,5 @@ update = { "DiagnosticChanged", "BufEnter" },                                -- 
 
 For example you could explicitly disable all the providers of this component except errors.
 ```lua
-component.diagnostics(ERROR = {}, WARN = false, INFO = false, HINT = false)
+component.diagnostics({ ERROR = {}, WARN = false, INFO = false, HINT = false })
 ```
