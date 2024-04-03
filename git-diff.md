@@ -29,11 +29,11 @@ init = require("heirline-components.all").init.update_events { "BufEnter" }, -- 
 
 For example you could explicitly pass the provider git_add to disable its icon.
 ```lua
-component.git_diff(git_add = { icon = false })
+component.git_diff({ git_add = { icon = false } })
 ```
 Or disable that provider entirely
 ```lua
-component.git_diff(git_add = false)
+component.git_diff({ git_add = false })
 ```
 
 ## More info
