@@ -47,7 +47,7 @@ on_click = {
 
 For example to disable the lsp client names: 
 ```lua
-component.lsp(lsp_client_names = false)
+component.lsp({ lsp_client_names = false })
 ```
 
 ## More info
