@@ -21,7 +21,7 @@ surround = {
 hl = hl.get_attributes "git_branch",                                         -- you can specify your own highlight group here.
 on_click = { name = "<your_event_name", callback = function() end }          -- what happens when you click the component.
 update = { "User", pattern = "GitSignsUpdate" },                             -- events that make the component refresh.
-init = require("heirline-components.all").init.update_events { "BufEnter" }, -- what happens when the component starts.
+init = require("heirline-components.all").init.update_events({ "BufEnter" }), -- what happens when the component starts.
 ```
 
 For example you could explicitly pass a provider to the component to customize its icon.
