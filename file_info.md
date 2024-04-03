@@ -33,8 +33,8 @@ hl = hl.get_attributes "file_info",
 ## Examples
 You can explicitely pass providers to the component to modify the information it displays.
 ```lua
-require("heirline-components.all").component.file_info { filetype = false, filename = {}, file_modified = false } -- icon+filename+extension
-require("heirline-components.all").component.file_info { file_icon = {}, filetype = false, filename = false, file_modified = false } -- icon only
+require("heirline-components.all").component.file_info({ filetype = false, filename = {}, file_modified = false }) -- icon+filename+extension
+require("heirline-components.all").component.file_info({ file_icon = {}, filetype = false, filename = false, file_modified = false }) -- icon only
 ```
 icon+filename+extension
 ![screenshot_2024-02-22_15-52-31_278241997](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/de6ad94f-76d4-4631-a8b8-2f3e9abb861e)
