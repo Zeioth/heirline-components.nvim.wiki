@@ -8,8 +8,8 @@ You can see how this component look on the extremes of the next image: It will s
 
 If you prefer the look of classic vim, you can add it like:
 ```lua
-require("heirline-components.core").component.mode { mode_text = {} } -- on the left side
-require("heirline-components.core").component.mode { mode_text = {}, surround = { separator = "right" } } -- on the right side
+require("heirline-components.core").component.mode({ mode_text = {} }) -- on the left side
+require("heirline-components.core").component.mode({ mode_text = {}, surround = { separator = "right" } }) -- on the right side
 ```
 ![screenshot_2024-02-16_22-41-04_852435969](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/b6710bbf-072e-4c64-88c0-dfe94facd407)
 
@@ -33,7 +33,7 @@ update = {
 ```
 For example to use the component `mode` with the provider `mode_text` and its option `pad_text` you could do: 
 ```lua
-component.mode(mode_text = { pad_text = "right" })
+component.mode({ mode_text = { pad_text = "right" } })
 ```
 To align the text displayed by the component mode to the right.
 
