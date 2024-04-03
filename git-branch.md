@@ -26,7 +26,7 @@ init = require("heirline-components.all").init.update_events { "BufEnter" }, -- 
 
 For example you could explicitly pass a provider to the component to customize its icon.
 ```lua
-component.git_branch(git_branch = { icon = { kind = "SomeOtherIcon" } })
+component.git_branch({ git_branch = { icon = { kind = "SomeOtherIcon" } } })
 ```
 
 ## More info
