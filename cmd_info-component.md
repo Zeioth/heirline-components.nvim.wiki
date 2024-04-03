@@ -46,5 +46,5 @@ hl = hl.get_attributes "cmd_info",
 
 For example you could explicitly pass the provider `macro_recording` to the component to customize its icon.
 ```lua
-component.cmd_info(macro_recording = { icon { kind = "SomeOtherIcon" } })
+component.cmd_info({ macro_recording = { icon { kind = "SomeOtherIcon" } } })
 ```
