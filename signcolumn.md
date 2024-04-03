@@ -6,9 +6,6 @@ require("heirline-components.all").component.signcolumn()
 On the left side of the image you can see it displays a vertical highlight indicating the lines that have been modified since the last commit (hunk).
 ![screenshot_2024-02-24_01-12-46_770072633](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/df4c5a29-7a9e-40d2-bc89-09ebc3109b78)
 
-If you click it, it will display it on detail.
-![screenshot_2024-02-24_01-13-09_465476758](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/027dfa90-d901-46f5-84d8-e1274720bb0f)
-
 ## Available providers
 These are the available providers for this component and its options.
 
@@ -26,7 +23,7 @@ on_click = {
     then
       env.sign_handlers[args.sign.name](args)
     end
-      vim.cmd(":silent! Gitsigns preview_hunk") -- Show hunk on click
+      -- vim.cmd(":silent! Gitsigns preview_hunk") -- Show hunk on click
   end,
 },
 ```
