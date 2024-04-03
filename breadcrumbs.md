@@ -18,7 +18,7 @@ update = "CursorMoved",
 
 For example you could change the highlights
 ```lua
-component.breadcrumbs { hl = <your_highlights> }
+component.breadcrumbs({ hl = <your_highlights> })
 ```
 
 ## More info
