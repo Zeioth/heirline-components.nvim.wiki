@@ -16,6 +16,14 @@ surround = {
   color = "virtual_env_bg",                                                       -- you can set a custom background color, for example "#444444".
   condition = require("heirline-components.all").condition.has_virtual_env        -- a function that determines when to display the component.
 },
+on_click = {                                                                      -- on click, allow selecting virtual env.
+  name = "heirline_virtual_env",
+  callback = function()
+   if is_available("venv-selector.nvim") then
+      vim.schedule(vim.cmd.VenvSelect)
+    end
+  end,
+},
 hl = hl.get_attributes "virtual_env",                                             -- you can specify your own highlight group here.
 ```
 
