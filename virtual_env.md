@@ -24,7 +24,7 @@ on_click = {                                                                    
     end
   end,
 },
-hl = hl.get_attributes "virtual_env",                                             -- you can specify your own highlight group here.
+hl = hl.get_attributes("virtual_env"),                                            -- you can specify your own highlight group here.
 ```
 
 For example you could change the text displayed when treesitter is enabled
