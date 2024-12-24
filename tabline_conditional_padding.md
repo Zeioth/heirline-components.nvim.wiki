@@ -6,7 +6,7 @@ require("heirline-components.all").component.tabline_conditional_padding()
 It applies padding under certain conditions. For example, given the next screenshot
 ![screenshot_2024-02-23_21-43-06_942302604](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/adb820d8-25df-4f69-97d1-d9392bc9a390)
 
-If we open nerdtree, it will apply padding to the tab name:
+If we open nerdtree, it will apply padding to the tabline:
 ![screenshot_2024-02-23_21-41-45_183029696](https://github.com/Zeioth/heirline-components.nvim/assets/3357792/8959153b-0fcc-44e1-8106-7a1b47fdf4e5)
 
 ## Available providers
