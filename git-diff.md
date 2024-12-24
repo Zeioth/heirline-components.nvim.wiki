@@ -37,4 +37,4 @@ component.git_diff({ git_add = false })
 ```
 
 ## More info
-This component won't display if you don't have the plugin [gitsigns](https://github.com/lewis6991/gitsigns.nvim).
+This component won't display if you don't have one of the plugins: [gitsigns](https://github.com/lewis6991/gitsigns.nvim), or [mini.diff](https://github.com/echasnovski/mini.diff).
